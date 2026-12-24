@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://mfat4coglppg"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_mwb40"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_80nbo"]
+
+[node name="Node3D" type="Node3D" unique_id=2006639468]
+
+[node name="CharacterBody3D" type="CharacterBody3D" parent="." unique_id=2111474539]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D" unique_id=1911228333]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0432496, 0)
+shape = SubResource("CapsuleShape3D_mwb40")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=921241216]
+transform = Transform3D(8.610548, 0, 0, 0, 1, 0, 0, 0, 2.9459186, 0, 0, 0.97686994)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1820022095]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.102778256, -0.35506976, -1.1927633)
+shape = SubResource("BoxShape3D_80nbo")
